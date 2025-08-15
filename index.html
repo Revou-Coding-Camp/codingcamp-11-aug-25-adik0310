@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <nav>
+      <img src="images/foto-logo.jpeg" alt="Logo" class="logo" />
+      <ul>
+        <li><a href="#welcome" class="active">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#message-me">Message Me</a></li>
+      </ul>
+    </nav>
+  </header>  
+
+<!-- Welcome Banner -->
+    <section id="welcome">
+    <div class="welcome-container">
+      <img src="images/foto-banner.jpg" alt="Welcome Banner" class="welcome-image" />
+      <div class="welcome-text animate-text">
+        <h1 id="greeting">Hi, Welcome To My Portfolio</h1>
+        <p>Saya ANNISA DILA KAMILAH mahasiswa yang sedang belajar web development.</p>
+      </div>
+    </div>
+  </section>
+    
+<!-- About Me -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images\foto-me.jpg" alt="Foto Profil" />
+      </div>
+      <div class="about-text">
+        <p>
+          Saya <strong>Annisa Dila Kamilah</strong>, mahasiswa S1 Teknik Informatika di Bandung, Jawa Barat.  
+          Selain kuliah, saya aktif sebagai <span class="highlight">freelance Web Developer</span>, mengerjakan proyek pembuatan website yang <em>responsif</em> dan <em>modern</em>.
+        </p>
+  
+        <h3>🎓 Pendidikan</h3>
+        <ul>
+          <li><strong>2023 - Sekarang</strong> | S1 Teknik Informatika – Universitas di Bandung, Jawa Barat | IPK 3,72</li>
+          <li><strong>2020 - 2023</strong> | SMK Bahrul 'Uluum Kawali Ciamis – Jurusan Rekayasa Perangkat Lunak | Lulusan Terbaik</li>
+        </ul>
+  
+        <h3>💼 Pengalaman</h3>
+        <ul>
+          <li><strong>2024</strong> | Pembuatan Website Company Profile untuk UMKM – Fokus pada desain responsif dan pengalaman pengguna</li>
+          <li><strong>2023</strong> | Landing Page Promosi Produk – Implementasi animasi dan optimasi SEO</li>
+          <li><strong>2023</strong> | Anggota Tim Web Development di Kegiatan Kampus – Kolaborasi pengembangan fitur interaktif</li>
+        </ul>
+  
+        <p>📍 Berdomisili di Cipaku, Ciamis, Jawa Barat</p>
+      </div>
+    </div>
+  </section>
+
+
+<!-- Portfolio -->
+<section id="portfolio">
+    <h2>Portofolio</h2>
+  
+    <div class="portfolio-container">
+      <!-- Proyek 1 -->
+      <div class="portfolio-item">
+        <img src="images/rental.jpeg" alt="Sistem Rental Mobile">
+        <h3>Website Sistem Rental Mobile</h3>
+        <p>Mengembangkan sistem rental kendaraan berbasis web secara kelompok, meliputi fitur pemesanan, manajemen kendaraan, dan laporan transaksi.</p>
+        <div class="project-tags">
+          <span class="tag">Kelompok</span>
+          <span class="tag">Laravel</span>
+          <span class="tag">MySQL</span>
+        </div>
+      </div>
+  
+      <!-- Proyek 2 -->
+      <div class="portfolio-item">
+        <img src="images/perpustakaan.png" alt="Sistem Informasi Perpustakaan">
+        <h3>Website Sistem Informasi Perpustakaan</h3>
+        <p>Membuat website GUI untuk manajemen perpustakaan, termasuk peminjaman, pengembalian, dan inventaris buku.</p>
+        <div class="project-tags">
+          <span class="tag">Mandiri</span>
+          <span class="tag">PHP</span>
+          <span class="tag">Bootstrap</span>
+        </div>
+      </div>
+  
+      <!-- Proyek 3 -->
+      <div class="portfolio-item">
+        <img src="images/spp.png" alt="Aplikasi Pembayaran SPP">
+        <h3>Aplikasi Pembayaran SPP</h3>
+        <p>Mengembangkan aplikasi mandiri untuk mempermudah pembayaran SPP siswa, dilengkapi fitur histori pembayaran dan notifikasi.</p>
+        <div class="project-tags">
+          <span class="tag">Mandiri</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">PHP</span>
+        </div>
+      </div>
+    </div>
+  
+    <!-- Skill & Tools -->
+    <div class="skills-section">
+      <h3>💻 Skill & Tools</h3>
+      <div class="skills-grid">
+        <div class="skill-item"><span>HTML</span></div>
+        <div class="skill-item"><span>CSS</span></div>
+        <div class="skill-item"><span>JavaScript</span></div>
+        <div class="skill-item"><span>PHP</span></div>
+        <div class="skill-item"><span>Java</span></div>
+        <div class="skill-item"><span>MySQL</span></div>
+        <div class="skill-item"><span>Bootstrap</span></div>
+        <div class="skill-item"><span>Laravel</span></div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Message Me -->
+  <section id="message-me">
+    <h2>Message Me</h2>
+    <form id="messageForm">
+      <label>Nama:</label>
+      <input type="text" name="nama" required /><br />
+
+      <label>Tanggal Lahir:</label>
+      <input type="date" name="tanggal" required /><br />
+
+      <label>Jenis Kelamin:</label>
+      <input type="radio" name="gender" value="Laki-laki" /> Laki-laki
+      <input type="radio" name="gender" value="Perempuan" /> Perempuan<br />
+
+      <label>Pesan:</label>
+      <textarea name="pesan" required></textarea><br />
+
+      <button type="submit">Kirim</button>
+    </form>
+
+    <div id="result">
+      <!-- Data form akan muncul di sini -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Annisa Dila Kamilah | Portfolio Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</body>
+</html>
